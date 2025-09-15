@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All About Blood</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+      font-family: 'Roboto';font-size: 22px;
+    
+      background-repeat: no-repeat; 
+  background-position: center; 
+  background-size: cover;
+      
+    }
+
+   
+   
+    .topnav {
+  overflow: hidden;
+  background-color:#BE1010;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+
+
+.topnav a.active {
+ 
+  color: yellow;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+
+
+    .search-box input {
+      padding: 8px 12px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+  
+    footer {
+      background: #c8102e;
+      color: white;
+      padding: 40px 60px 20px 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 15px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-column ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 20px;
+      transition: 0.3s;
+    }
+
+    .footer-column ul li a:hover {
+      text-decoration: underline;
+    }
+
+
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 20px;
+    }
+
+    .contact-info i {
+      margin-right: 8px;
+    }
+
+    .social-icons {
+      margin-top: 15px;
+    }
+
+    .social-icons a {
+      display: inline-block;
+      margin-right: 12px;
+      font-size: 22px;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #222;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.5);
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+      font-size: 20px;
+    }
+
+
+  
+    .hero {
+      position: relative;
+      background: url(5.jpg) no-repeat center center/cover;
+      height: 400px;
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      padding-left: 50px;
+      color: #c8102e;
+    }
+
+    .hero-content {
+      max-width: 400px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      font-weight: bold;
+      margin: 0 0 20px;
+      line-height: 1.2;
+    }
+
+    .hero button {
+      background: #c8102e;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #a10d24;
+    }
+
+    
+    .info {
+      background: #ffecec;
+      text-align: center;
+      padding: 30px 20px;
+      color: #c8102e;
+      font-weight: bold;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+     .section1 {
+      display: flex;
+      align-items: flex-start;
+      padding: 40px;
+      gap: 30px;
+    }
+
+  
+    .section1 img {
+      width: 50%;
+      height:500px;
+      border-radius: 8px;
+    }
+
+  
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      flex: 1;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      color: #c8102e;
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .card p {
+      margin: 0;
+      line-height: 1.5;
+      color: #333;
+      font-size: 18px;
+    }
+
+    .chart-image {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.chart-section {
+  flex: 1 1 400px;
+}
+
+.compatibility-chart {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.compatibility-chart th,
+.compatibility-chart td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.compatibility-chart th {
+  background-color: #e0e0e0;
+}
+
+.compatibility-chart td {
+  font-size: 1.2rem;
+}
+
+.info-box {
+  flex: 1 1 400px;
+  /* margin-top: 80px; */
+  background-color: #c62828;
+  color: white;
+  padding: 1.5rem;
+ 
+}
+
+.info-box h2 {
+  margin-top: 0;
+  font-size: 30px;
+}
+
+.info-box p {
+  margin: 0.75rem 0;
+  line-height: 1.5;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+
+    a{
+      text-decoration: none;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+ <div class="topnav" id="myTopnav">
+  
+        <a href="about.html"><img src="logo.png" class="logo"></a>
+      <a href="home.html">Home</a>
+     <a href="about.html" >About Us</a>
+      <a href="blood.html" class="active">Looking For Blood</a>
+     <a href="organ.html">Organ Donation</a>
+      <a href="contact.html">Contact Us</a>
+    
+    <div class="search-box">
+      <a href="#"><input type="text" placeholder="Search"></a>
+      <a href="login.html"><i class="fa fa-user" aria-hidden="true" style="color:white;"></i></a>
+    </div>
+   <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars" style="color:white;"></i>
+  </a></div>
+ 
+
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>ALL<br>ABOUT<br>BLOOD</h1>
+      <button><a href="age.html">Am I Eligible?</a></button>
+    </div>
+  </section>
+
+
+  <section class="info">
+    The Need For Blood Is Constant, And Because There's No Substitute For Blood, <br>
+    New Zealand Relies On The Generosity Of Everyday Heroes Like You To Make Sure <br>
+    There's Enough Available For Those Who Need It.
+  </section>
+
+   <section class="section1">
+    <img src="1.jpg" alt="Blood Donation">
+  
+    <div class="cards">
+      <div class="card">
+        <h3>Red Blood Cells</h3>
+        <p>Red Blood Cells Carry Oxygen Through The Body.</p>
+        <p>Red Blood Cells Must Be Transfused Within 35 Days.</p>
+      </div>
+      <div class="card">
+        <h3>White Blood Cells</h3>
+        <p>White Blood Cells Help Defend The Body From Disease And Foreign Matter.</p>
+        <p>White Blood Cells Last 24 Hours.</p>
+      </div>
+      <div class="card">
+        <h3>Platelets</h3>
+        <p>Platelets Have Unique Blood Clotting Properties.</p>
+        <p>Platelets Must Be Transfused Within 7 Days.</p>
+      </div>
+      <div class="card">
+        <h3>Plasma</h3>
+        <p>Plasma Makes Up Over Half The Volume Of Blood And Is Packed Full Of Proteins And Antibodies.</p>
+        <p>Plasma Can Be Frozen For Up To 2 Years Or Made Into 11 Lifesaving Products.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+           <section class="chart-section">
+  
+  <img src="7.png" alt="Blood Donor Compatibility Chart" class="chart-image" />
+    </section>
+
+    <aside class="info-box">
+      <h2>Why Your Blood Group Is Important</h2>
+      <p>Did you know we have two main blood group systems which help decide who gets your blood? The ABO system and the Rh(D) type.</p><br>
+      <p>The combination of these two systems gives us the eight commonly known blood types: A+, A−, B+, B−, AB+, AB−, O+, O−.</p><br>
+      <p>Knowing the right blood type to give to a patient can prevent complications following a blood transfusion or organ transplant.</p><br>
+      <p>Do you know what blood type you are? Check out the receivers chart to see who you're compatible with.</p>
+    </aside>
+  </div>
+
+   <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Looking for Blood</a></li>
+          <li><a href="#">Blood Availability</a></li>
+          <li><a href="#">Blood Bank Directory</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Want to Donate Blood</a></li>
+          <li><a href="#">Blood Donation Camps</a></li>
+          <li><a href="#">Donor Login</a></li>
+          <li><a href="#">About Blood Donation</a></li>
+          <li><a href="#">Register VBD Camp</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Other Links</h3>
+        <ul>
+          <li><a href="#">Blood Bank Login</a></li>
+          <li><a href="#">Add your Blood Bank</a></li>
+        </ul>
+    </div>
+      <div class="footer-column contact-info">
+        <h3>Contact Info</h3>
+        <p><i class="fa-solid fa-location-dot"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+        <p><i class="fa-solid fa-phone"></i> +91-869-011-0011</p>
+        <p><i class="fa-solid fa-envelope"></i> bookingorgans@gmail.com</p>
+        <div class="social-icons">
+          <a href="www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+          <a href="www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.xmarksolutions.in/"><i class="fa-solid fa-xmark"></i></a>
+          <a href="www.facebook.com"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+    </div>  
+    <div class="footer-bottom">
+      © 2008–2025 Organs booking service. All Rights Reserved
+    </div>
+  </footer>
+<script>
+    function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+    </script>
+
+
+</body>
+</html>
